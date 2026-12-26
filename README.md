@@ -104,3 +104,7 @@ Keyboard-operable throughout (every metaphor is a button, focus shows its path),
 for the pop-up card (focus moves in, is trapped, and returns), heading structure, WCAG AA
 contrast (checked with axe-core), and `prefers-reduced-motion` swaps movement, confetti and
 scanlines for simple fades. Sound effects are off unless switched on in the scorekeeper panel.
+
+## References
+
+Credit and inspiration is from Dr. David McHugh, University of Wisconsin-Madison, _AI Metaphor Tournament_ (2025) CC BY 4.0
