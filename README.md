@@ -17,6 +17,8 @@ design and print for voting at the beginning of each class.
 - Hosted on GitHub Pages.
 - No student names anywhere. Not in the data, not on the page.
 
+Access the Fall 2026 bracket online at https://sudo-broberts66.github.io/AI-metaphor-tournament-2026/
+
 ## Addresses
 
 | Who | Address | What it does |
